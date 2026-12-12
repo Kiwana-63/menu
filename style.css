@@ -1,0 +1,254 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: hsl(41, 100%, 86%);
+    margin: 0;
+    padding: 0;
+}
+
+
+.menu-title {
+    font-size: 5em;
+    color: #1a1f4a;
+    text-align: center;
+    font-style: italic;
+}
+.menu-subtitle {
+    font-size: 2em;
+    color: #99753f;
+    text-align: center;
+    font-style: italic;
+}
+.dish-name {
+    font-size: 1.5em;
+    color: #4a1f1f;
+    text-align: right;
+    font-style: italic;
+}
+.dish-image {
+    display: block;
+    margin-left: auto;
+    margin-right: 0;
+}
+.dish-description {
+    font-size: 1.2em;
+    color: #4a1f1f;
+    text-align: right;
+    font-style: italic;
+}
+.alamond {
+    font-size: 1.5em;
+    color: #7e571e;
+    text-align: left;
+    font-style: italic;
+}
+.alamond-image {
+    display: block;
+    margin-left: 0;
+    margin-right: auto;
+}
+.alamond-description {
+    font-size: 1.2em;
+    color: #7e571e;
+    text-align: left;
+    font-style: italic;
+}
+.shell {
+    font-size: 1.5em;
+    color: #275394;
+    text-align: right;
+    font-style: italic;
+}
+.shell-image {
+    display: block;
+    margin-left: auto;
+    margin-right: 0;
+}
+.shell-description {
+    font-size: 1.2em;
+    color: #275394;
+    text-align: right;
+    font-style: italic;
+}
+.gateao {
+    font-size: 1.5em;
+    color: #791c79;
+    text-align: left;
+    font-style: italic;
+}
+.gateao-image {
+    display: block;
+    margin-left: 0;
+    margin-right: auto;
+}
+.gateao-description {
+    font-size: 1.2em;
+    color: #791c79;
+    text-align: left;
+    font-style: italic;
+}
+.latte {
+    font-size: 1.5em;
+    color: #9a683f;
+    text-align: right;
+    font-style: italic;
+}
+.latte-image {
+    display: block;
+    margin-left: auto;
+    margin-right: 0;
+}
+.latte-description {
+    font-size: 1.2em;
+    color: #9a683f;
+    text-align: right;
+    font-style: italic;
+}
+.gentle-sea-breeze {
+    font-size: 1.5em;
+    color: #3a7f9a;
+    text-align: left;
+    font-style: italic;
+}
+.gentle-sea-breeze-image {
+    display: block;
+    margin-left: 0;
+    margin-right: auto;
+}
+.gentle-sea-breeze-description {
+    font-size: 1.2em;
+    color: #3a7f9a;
+    text-align: left;
+    font-style: italic;
+}
+.gentle-sea-breeze-price {
+    font-size: 1.2em;
+    color: #3a7f9a;
+    text-align: left;
+    font-style: italic;
+}
+.alamond-price {
+    font-size: 1.2em;
+    color: #7e571e;
+    text-align: left;
+    font-style: italic;
+}
+.shell-price {
+    font-size: 1.2em;
+    color: #275394;
+    text-align: right;
+    font-style: italic;
+}
+.gateao-price {
+    font-size: 1.2em;
+    color: #791c79;
+    text-align: left;
+    font-style: italic;
+}
+.latte-price {
+    font-size: 1.2em;
+    color: #9a683f;
+    text-align: right;
+    font-style: italic;
+}
+.dish-price {
+    font-size: 1.2em;
+    color: #4a1f1f;
+    text-align: right;
+    font-style: italic;
+}
+.thank-you {
+    font-size: 2em;
+    color: #1a1f4a;
+    text-align: center;
+    font-style: italic;
+}
+.menu-link {
+    font-size: 1.5em;
+    color: #1a1f4a;
+    text-align: center;
+    font-style: italic;
+}
+
+body {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.menu-link {
+    display: block;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .menu-title {
+        font-size: 3em;
+    }
+
+    .menu-subtitle,
+    .thank-you {
+        font-size: 1.5em;
+    }
+
+    .dish-name,
+    .alamond,
+    .shell,
+    .gateao,
+    .latte,
+    .gentle-sea-breeze,
+    .dish-description,
+    .alamond-description,
+    .shell-description,
+    .gateao-description,
+    .latte-description,
+    .gentle-sea-breeze-description,
+    .dish-price,
+    .alamond-price,
+    .shell-price,
+    .gateao-price,
+    .latte-price,
+    .gentle-sea-breeze-price {
+        text-align: center;
+    }
+
+    .dish-image,
+    .alamond-image,
+    .shell-image,
+    .gateao-image,
+    .latte-image,
+    .gentle-sea-breeze-image {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+html {
+    scrollbar-color: #7b2cbf #f1e6fa;
+    scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1e6fa;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #7b2cbf;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #5a189a;
+}
